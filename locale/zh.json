@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "项目系统提示词",
+    "description": "用项目根目录的 .dsh/SYSTEM.md 与 SYSTEM.append.md 替换或扩展该项目会话的系统提示词。"
+  }
+}

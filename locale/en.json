@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Project system prompt",
+    "description": "Replaces or extends the system prompt for sessions in one project, from .dsh/SYSTEM.md and SYSTEM.append.md at the project root."
+  }
+}

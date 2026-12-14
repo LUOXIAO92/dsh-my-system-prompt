@@ -1,0 +1,9 @@
+# dsh-my-system-prompt — project-level system prompt bundle patch.
+#
+# The row mounts at profile scope so its `system-prompt/assemble` listener runs
+# for every Agent in the profile. `./index.js` is anchored beside this patch
+# file, so the same row resolves both for a linked workspace directory and for
+# the copy npm installs into the profile.
+- insert:
+    - id: my-system-prompt
+      name: ./index.js
