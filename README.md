@@ -1,5 +1,7 @@
 # dsh-my-system-prompt
 
+[English](README.en.md) | 中文
+
 给 DeepSeek Harness（dsh）用的**项目级系统提示词**插件：从会话所在项目的根目录读取
 `SYSTEM.md` / `SYSTEM.append.md`，替换或扩展该会话的系统提示词。
 
@@ -133,12 +135,6 @@ lib/config.js     # 配置校验与默认值
 lib/files.js      # 项目根发现、限长读取、frontmatter、变量展开
 lib/hook.js       # system-prompt/assemble 监听器
 cordis.patch.yml  # bundle 行声明
-```
-
-发布前检查：
-
-```sh
-npm pack --dry-run   # 确认 files 列表
 ```
 
 ## License
